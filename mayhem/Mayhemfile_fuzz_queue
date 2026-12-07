@@ -1,0 +1,11 @@
+project: savantenvs/swift-corelibs-libdispatch
+target: fuzz-queue
+
+cmds:
+  - cmd: /mayhem/fuzz_queue
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-queue/testsuite
