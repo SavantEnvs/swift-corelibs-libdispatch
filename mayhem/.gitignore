@@ -1,0 +1,4 @@
+# Build trees written by mayhem/build.sh (configure state + objects): ignored so `git clean -ffdX`
+# removes them before a graded rebuild.
+/build-fuzz/
+/build-test/
